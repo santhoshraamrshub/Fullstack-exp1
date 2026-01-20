@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration</title>
+<style>
+    input:valid {
+      border-color: green;
+    }
+    input:invalid {
+      border-color: red;
+    }
+</style>
+</head>
+<h1 style="text-align:center;">Student Registration </h1>
+<body style="text-align:center;">
+<form>
+	<label for="fname">Full name:</label><br>
+	<input  required type="text" id="fname" name="fname"><br>
+<p style="color:red;">Must contain 9-50 letters</p>
+	<label for="email">Email:</label><br>
+	<input required type="text" id="email" name="email"><br>
+<p style="color:red;">Valid email required</p>
+	<label for="age">Age:</label><br>
+	<input required type="number" id="age" name="age"><br>
+<p style="color:red;">Age 16-30 only</p>
+</form>
+<br>
+<button>Register</button>
+</body>
+</html>
